@@ -1,16 +1,17 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//OR Week 27//Event Calendar//EN
+PRODID:-//DCU Library//Open Research Week 2027//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:or-week-27-tue-pm@orweek27
-DTSTAMP:20261209T153000Z
+UID:orweek2027-tue-pm@dcu.ie
+DTSTAMP:20261215T124500Z
 DTSTART:20270216T140000Z
 DTEND:20270216T153000Z
-SUMMARY:OR Week '27 - Tue PM
+SUMMARY:Open Research Week 2027 - Tuesday Afternoon Session
 LOCATION:https://universityofgalway-ie.zoom.us/j/99270552966?pwd=TFTCmEqa39ZT0p5kbb3Am0cC06aJAV.1
-DESCRIPTION:Join Zoom Meeting:\nhttps://universityofgalway-ie.zoom.us/j/99270552966?pwd=TFTCmEqa39ZT0p5kbb3Am0cC06aJAV.1\n\nMeeting ID: 992 7055 2966\nPasscode: 760622
+DESCRIPTION:Open Research Week 2027 (Tuesday PM Session)\n\nJoin Zoom Meeting:\nhttps://universityofgalway-ie.zoom.us/j/99270552966?pwd=TFTCmEqa39ZT0p5kbb3Am0cC06aJAV.1\n\nMeeting ID: 992 7055 2966\nPasscode: 760622\n\nMeeting Chat Link:\nhttps://universityofgalway-ie.zoom.us/launch/jc/99270552966\n\nMore details: https://www.dcu.ie/library/open-research-week
 STATUS:CONFIRMED
+SEQUENCE:1
 END:VEVENT
 END:VCALENDAR
